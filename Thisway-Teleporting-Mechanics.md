@@ -38,7 +38,7 @@ player.teleport(location);
         * `return true;` so that the console knows everything worked right.
 
 ## Tracking of Player's Head Into a Block
-As of update 1.1 (Specifically, Commit [`hash`](https://github.com/<commit>)), Thisway has a detector to see if the new location \[that it will teleport you to\] is safe for you to be teleported to (The block where your head will be!). Thisway has a select list of blocks which it will allow the player's head to be in.
+As of update 1.1 (Specifically, Commit [`73bed9a`](https://github.com/Toydotgame/Thisway/commit/73bed9a1ad8a538eb9ed1275b26b1c686b8077fc)), Thisway has a detector to see if the new location \[that it will teleport you to\] is safe for you to be teleported to (The block where your head will be!). Thisway has a select list of blocks which it will allow the player's head to be in.
 
 There is currently just a massive `if()` statement to test for any of these blocks. This is slow as all hell and will not go nicely to my users of Thisway Light. I need to make some kind of array in `DataStorage.java` with all of these Spigot IDs in it, and have that run when the plugin is initialised. If _you_ have a more efficient version, feel free to open a pull request!
 
