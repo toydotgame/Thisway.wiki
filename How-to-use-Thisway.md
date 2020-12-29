@@ -42,4 +42,4 @@ New Player Head Location Block Type: <block>
 === THISWAY DEBUG END ===
 ```
 
-#### Debug outputs can be found on the [Outputs](https://github.com/Toydotgame/Thisway/wiki/Outputs) page.
+#### Debug outputs can be found on the [Outputs](https://github.com/Toydotgame/Thisway/wiki/Outputs#debug-mode-output) page.
