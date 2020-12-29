@@ -24,3 +24,22 @@ gh repo clone Toydotgame/Thisway
 * Press _Open_.
 ![Eclipse Import Menu with Files Imported](https://imgur.com/bbPGJal.png)
 * Press _Finish_.
+
+## Importing the SDK (Spigot 1.6.4)
+* Download `server.jar` from the root of this repo.
+### Setting up the library in Eclipse:
+* Right-click on your project and select _Properties_ (At the bottom!).
+* In the left pane, select _Java Build Path_:
+![Eclipse Libraries Window](https://imgur.com/Nzv9Quu.png)
+* Go over to the _Libraries_ tab.
+* Select _Modulepath_:
+![https://imgur.com/yxhY1N6.png](https://imgur.com/yxhY1N6.png)
+* Press _Add External JARs_ (on the right).
+* Browse to the location where you saved `server.jar` and open it.
+* Select _Apply and Close_:
+![https://imgur.com/8wR27xw.png](https://imgur.com/8wR27xw.png)
+
+### Open `src/io.github.Toydotgame` in the navigation pane.
+### Open `Thisway.java`. That's your source code, ready for you to edit!
+
+## Building a Plugin JAR
