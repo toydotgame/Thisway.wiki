@@ -3,4 +3,5 @@ Welcome to the Thisway wiki! Right now it's very basic; but I'm slowly adding mo
 ***
 
 ## Index:
-[Teleporting Mechanics](https://github.com/Toydotgame/Thisway/wiki/Thisway-Teleporting-Mechanics)
+* [Usage](https://github.com/Toydotgame/Thisway/wiki/How-to-use-Thisway)
+* [Teleporting Mechanics](https://github.com/Toydotgame/Thisway/wiki/Thisway-Teleporting-Mechanics)
