@@ -43,3 +43,16 @@ gh repo clone Toydotgame/Thisway
 ### Open `Thisway.java`. That's your source code, ready for you to edit!
 
 ## Building a Plugin JAR
+Make sure to save before compiling! (`Ctrl`+`S`)
+* Right click the _Thisway_ project and select _Export_.
+* Select _JAR File_. **Do not** select _Runnable JAR file_, it won't run in Spigot!
+![Eclipse Compile Window](https://imgur.com/fW8ipxh.png)
+* Press _Next_.
+* Tick the box next to the project name (_Thisway_), then deselect all files in the right pane _except_ `plugin.yml` - leave that checked.
+![Files to Select](https://imgur.com/QdaB6NJ.png)
+* Choose an export location. It's best to choose the `/plugins` folder of your Minecraft Server (For me it would be something like `/home/matthew/ICCMC/plugins`
+* Select _Finish_.
+
+## Loading the plugin in your server:
+If your server is already running, type `reload` into the console to reload all plugins.
+If your server is not already running, launch it, and the plugin will be loaded automatically.
