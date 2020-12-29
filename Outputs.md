@@ -1,3 +1,5 @@
+### If you get an error different to one shown here - particularly one of those big Java errors - _please_ open a new issue!
+
 ## Normal Cases:
 Outcome | Message
 ---- | ----
