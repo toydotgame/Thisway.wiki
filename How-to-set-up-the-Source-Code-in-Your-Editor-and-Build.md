@@ -1,0 +1,26 @@
+## Preface
+1. I use Arch Linux. I'm going to make this tutorial for Linux directories and applications. Java will work cross-platform, so no need to worry about re-writing anything; but file locations will be different. For me `~/Documents/Code/Thisway` would be `C:\Users\<username>\Documents\Code` on Windows. If you're on MacOS for development, 1. I'm so sorry, and 2. Linux and MacOS file locations are near-identical, do some guesswork! Windows users, your guesswork is harder but by now you should know.
+2. The IDE I use is Eclipse. Please tweak these instructions for your IDE if you use something different, i.e: IntelliJ.
+
+## Cloning
+Use your favourite tool to clone this repo.:
+#### Git:
+```
+git clone https://github.com/Toydotgame/Thisway
+```
+#### GitHub CLI:
+```
+gh repo clone Toydotgame/Thisway
+```
+
+## Setting up the Project in Your IDE
+* Open Eclipse (Again, or your IDE. I'm using Eclipse, that's what I'm going to say.
+* Right-click in the navigation pane and select _Import_, you'll get this screen:
+![Eclipse Import Menu](https://imgur.com/n1g1m7I.png)
+* Select _Projects from Folder or Archive_.
+* Press _Next_.
+* Select the folder you just cloned:
+![File Import Menu](https://imgur.com/CM1I1JG.png)
+* Press _Open_.
+![Eclipse Import Menu with Files Imported](https://imgur.com/bbPGJal.png)
+* Press _Finish_.
