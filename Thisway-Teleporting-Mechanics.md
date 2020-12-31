@@ -25,6 +25,7 @@ Thisway uses little "steps" in it's code, making it easier to understand the bas
             * If `DataStorage.facing` is `"WEST"`, modify the X coordinate by the distance specified earlier _negatively_.
         * Finalise the new coordinates for the player.
             * If Debug Mode is on, print the modified coordinates.
+        * If the player's new location is over air, place a glass block to catch them.
         * Get the world name.
             * If there's Debug Mode, print the world name to chat.
         * Get the player's pitch. (Vertical camera angle)
