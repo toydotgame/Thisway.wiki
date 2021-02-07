@@ -23,6 +23,8 @@ Success (In console) | `<playername> teleported <distance> blocks, from <x>, <y>
 ## Debug Mode Output:
 Name | Placeholder | Description | Example
 ---- | ----------- | ----------- | -------
+Plugin Version | `<version>` | This will be the current version number of Thisway. | `1.2.1` (As of writing)
+Up-to-date Message | `<uptodate>` | This will be a message being green or red depending on if your copy of Thisway is up-to-date or not, respectively.
 Player Yaw | `<yaw>` | The angle of the camera horizontally. Used to get what cardinal direction the player is looking. | `-123.45678`
 Player Pitch | `<pitch>` | The angle of the camera vertically. Not really needed. Only used to that when teleporting, the player's camera stays in the same place. | `-98.76543`
 Player Facing | `<facing>` | The cardinal direction the player is facing. Deduced from the player's yaw. | `NORTH`
