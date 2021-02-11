@@ -35,7 +35,7 @@ gh repo clone Toydotgame/Thisway
 * Select _Modulepath_:
 ![https://imgur.com/yxhY1N6.png](https://imgur.com/yxhY1N6.png)
 * Press _Add External JARs_ (on the right).
-* Browse to the location where you saved `server.jar` and open it.
+* Go to the `libs/` folder in the repo. and select `spigot.jar` from that list.
 * Select _Apply and Close_:
 ![https://imgur.com/8wR27xw.png](https://imgur.com/8wR27xw.png)
 
@@ -43,15 +43,46 @@ gh repo clone Toydotgame/Thisway
 ### Open `Thisway.java`. That's your source code, ready for you to edit!
 
 ## Building a Plugin JAR
-Make sure to save before compiling! (`Ctrl`+`S`)
-* Right click the _Thisway_ project and select _Export_.
-* Select _JAR File_. **Do not** select _Runnable JAR file_, it won't run in Spigot!
-![Eclipse Compile Window](https://imgur.com/fW8ipxh.png)
-* Press _Next_.
-* Tick the box next to the project name (_Thisway_), then deselect all files in the right pane _except_ `plugin.yml` - leave that checked.
-![Files to Select](https://imgur.com/QdaB6NJ.png)
-* Choose an export location. It's best to choose the `/plugins` folder of your Minecraft Server (For me it would be something like `/home/matthew/ICCMC/plugins`
-* Select _Finish_.
+### Setting up Ant
+Thisway uses Ant mainly for API and other JARs in it's code. Ant also has a feature to auto-build on file saves, nice!
+So, to start you'll need to create a `build.ant` file to tell the Ant compiler what to do instead of manually doing this with JDK's compiler in Eclipse or your preferred IDE. (`build.ant` needs to be in the root of the repository)
+In `build.ant`, paste the following XML:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="SimpleProject" default="CreateJar" basedir = ".">
+	<basename file="${basedir}" property="project.projectname"/>
+	<property name="project.pluginsLocation" location="/path/to/your/export/location"/>
+	
+	<target name="clean" description="Cleans project">
+		<delete file="${project.pluginsLocation}/${project.projectname}.jar"/>
+	</target>
+	<target name="CreateJar" description="Create a jar for the project" depends="clean">
+		<jar destfile="${project.pluginsLocation}/${project.projectname}.jar">
+			<zipfileset src="${basedir}/lib/SpigotResourcesAPI-1.2.jar" includes="**/*.java **/*.class" />
+ 			<zipfileset src="${basedir}/lib/gson-2.8.6.jar" includes="**/*.java **/*.class" />
+			 <fileset dir="${basedir}">
+				<include name="**.yml"/> <!-- This is where you can add other filetypes, in this <fileset> tag. Currently it's just `.yml`. -->
+			</fileset>
+			<fileset dir="${basedir}\bin">
+				<include name="**"/>
+			</fileset>
+		</jar>
+	</target>
+</project>
+```
+All you'll need to change here is the `location` attribute of the `<property>` tag on line 4. Change `/path/to/your/export/location/` to wherever you want to export the JAR (Keep in mid that this is a folder, and not a JAR filename). e.g: `C:\Users\H4X0R\Code\Thatway\builds` or `/foo/bar/minecraft_server/plugins`, etc, etc.
+Now, right-click your project; click _Properties_; then choose _Builders_ in the left pane. Press _New_ (on the right); select _Ant Builder_; then press _OK_: (Make sure Ant is checked)
+![https://imgur.com/T8HcdXT.png](https://imgur.com/T8HcdXT.png)
+Select Ant, click _Edit_ on the right, then go to the _Refresh_ tab.
+Check _Refresh resources upon completion._ and select the _The project containing the selected resource_ radio button:
+![https://imgur.com/Yuvu2eQ.png](https://imgur.com/Yuvu2eQ.png)
+Go to the _Targets_ tab; select _Set Targets..._ next to _After a "Clean":_, and make sure the option that starts with `CreateJar` is checked. Press _OK_ to close that window.
+#### (Optional) Auto-building
+Select the _Set Targets..._ button next to _Auto Build:_, and check the box next to the `CreateJar`-related entry.
+That's just about it! Press _OK_ to close the Ant properties window; then press _Apply and Close_ to close the properties window for your project. Whenever you save a file, Ant will build it.
+<br>
+If you have auto-building on, you're done!
+If not, right click `build.ant` in the Package Explorer pane, right-click it, and select _Run As_ - then choose _1 Ant Build_.
 
 ## Loading the plugin in your server:
 If your server is already running, type `reload` into the console to reload all plugins.
