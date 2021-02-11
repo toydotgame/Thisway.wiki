@@ -8,3 +8,4 @@ Welcome to the Thisway wiki! Right now it's very basic; but I'm slowly adding mo
 * [Plugin Output](https://github.com/Toydotgame/Thisway/wiki/Outputs)
 * [Teleporting Mechanics](https://github.com/Toydotgame/Thisway/wiki/Thisway-Teleporting-Mechanics)
 * [Cloning and Modifying _Thisway_](https://github.com/Toydotgame/Thisway/wiki/How-to-set-up-the-Source-Code-in-Your-Editor-and-Build)
+* [Thanks](https://github.com/Toydotgame/Thisway/wiki/Thanks)
