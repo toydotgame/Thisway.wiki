@@ -35,9 +35,10 @@ gh repo clone Toydotgame/Thisway
 * Select _Modulepath_:
 ![https://imgur.com/yxhY1N6.png](https://imgur.com/yxhY1N6.png)
 * Press _Add External JARs_ (on the right).
-* Go to the `libs/` folder in the repo. and select `spigot.jar` from that list.
+* Go to the `lib/` folder in the repo. and select `spigot.jar` from that list.
 * Select _Apply and Close_:
 ![https://imgur.com/8wR27xw.png](https://imgur.com/8wR27xw.png)
+Rinse and repeat for [SpigotResourcesAPI](https://github.com/robertlit/SpigotResourcesAPI)!
 
 ### Open `src/io.github.Toydotgame` in the navigation pane.
 ### Open `Thisway.java`. That's your source code, ready for you to edit!
