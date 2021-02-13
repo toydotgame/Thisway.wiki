@@ -59,8 +59,7 @@ In `build.ant`, paste the following XML:
 	</target>
 	<target name="CreateJar" description="Create a jar for the project" depends="clean">
 		<jar destfile="${project.pluginsLocation}/${project.projectname}.jar">
-			<zipfileset src="${basedir}/lib/SpigotResourcesAPI-1.2.jar" includes="**/*.java **/*.class" />
- 			<zipfileset src="${basedir}/lib/gson-2.8.6.jar" includes="**/*.java **/*.class" />
+		    <!-- <zipfileset src="${basedir}/lib/<API>.jar" includes="**/*.java **/*.class" /> -->
 			 <fileset dir="${basedir}">
 				<include name="**.yml"/> <!-- This is where you can add other filetypes, in this <fileset> tag. Currently it's just `.yml`. -->
 			</fileset>
