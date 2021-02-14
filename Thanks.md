@@ -1,7 +1,3 @@
-A huge thanks to robertlit for his contributions in the form of his API: [SpigotResourcesAPI](https://github.com/robertlit/SpigotResourcesAPI)
-Other than that, Thisway needs Gson so that SpigotResourcesAPI can work.
+Currently Thisway uses no APIs or libraries.
 
-There aren't that many dependencies...
-
-
-Also, a huge thanks to the kind folks over at the SpigotMC forums for tolerating my foolishness and also providing great help!
+Nevertheless, I'd like to thank the folks on the SpigotMC _Spigot Plugin Development_ forum - for their help and toleration of me! :)
