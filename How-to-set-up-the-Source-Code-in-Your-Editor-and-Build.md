@@ -1,43 +1,36 @@
 ## Preface
-1. I use Arch Linux. I'm going to make this tutorial for Linux directories and applications. Java will work cross-platform, so no need to worry about re-writing anything; but file locations will be different. For me `~/Documents/Code/Thisway` would be `C:\Users\<username>\Documents\Code` on Windows. If you're on MacOS for development, 1. I'm so sorry, and 2. Linux and MacOS file locations are near-identical, do some guesswork! Windows users, your guesswork is harder but by now you should know.
-2. The IDE I use is Eclipse. Please tweak these instructions for your IDE if you use something different, i.e: IntelliJ.
+I use Linux and Eclipse. You might use the Mac OS, or Windows; obviously, you'll have to adjust my instructions for the file paths you use on your OS - as well as knowing how to do the things I do in Eclipse _in your IDE_ (where it be IntelliJ or whatever).
 
 ## Cloning
-Use your favourite tool to clone this repo.:
-#### Git:
+#### Over HTTP/HTTPS
 ```
-git clone https://github.com/Toydotgame/Thisway
+git clone https://github.com/toydotgame/Thisway.git
 ```
-#### GitHub CLI:
+#### Using SSH
 ```
-gh repo clone Toydotgame/Thisway
+git clone git@github.com:toydotgame/Thisway.git
 ```
 
 ## Setting up the Project in Your IDE
-* Open Eclipse (Again, or your IDE. I'm using Eclipse, that's what I'm going to say.
+* Open your IDE
 * Right-click in the navigation pane and select _Import_, you'll get this screen:
-![Eclipse Import Menu](https://imgur.com/n1g1m7I.png)
 * Select _Projects from Folder or Archive_.
 * Press _Next_.
 * Select the folder you just cloned:
-![File Import Menu](https://imgur.com/CM1I1JG.png)
 * Press _Open_.
-![Eclipse Import Menu with Files Imported](https://imgur.com/bbPGJal.png)
 * Press _Finish_.
 
 ## Importing the SDK (Spigot 1.6.4)
-* Download `server.jar` from the root of this repo.
+`spigot.jar` is in the `libs/` directory of this repo.
 ### Setting up the library in Eclipse:
 * Right-click on your project and select _Properties_ (At the bottom!).
 * In the left pane, select _Java Build Path_:
-![Eclipse Libraries Window](https://imgur.com/Nzv9Quu.png)
 * Go over to the _Libraries_ tab.
-* Select _Modulepath_:
+* Select _Modulepath_:<br>
 ![https://imgur.com/yxhY1N6.png](https://imgur.com/yxhY1N6.png)
-* Press _Add External JARs_ (on the right).
+* Press _Add JARS_ (on the right).
 * Go to the `lib/` folder in the repo. and select `spigot.jar` from that list.
 * Select _Apply and Close_:
-![https://imgur.com/8wR27xw.png](https://imgur.com/8wR27xw.png)
 
 ### Open `src/io.github.Toydotgame` in the navigation pane.
 ### Open `Thisway.java`. That's your source code, ready for you to edit!
@@ -69,12 +62,12 @@ In `build.ant`, paste the following XML:
 	</target>
 </project>
 ```
-All you'll need to change here is the `location` attribute of the `<property>` tag on line 4. Change `/path/to/your/export/location/` to wherever you want to export the JAR (Keep in mid that this is a folder, and not a JAR filename). e.g: `C:\Users\H4X0R\Code\Thatway\builds` or `/foo/bar/minecraft_server/plugins`, etc, etc.
-Now, right-click your project; click _Properties_; then choose _Builders_ in the left pane. Press _New_ (on the right); select _Ant Builder_; then press _OK_: (Make sure Ant is checked)
-![https://imgur.com/T8HcdXT.png](https://imgur.com/T8HcdXT.png)
+All you'll need to change here is the `location` attribute of the `<property>` tag on line 4. Change `/path/to/your/export/location/` to wherever you want to export the JAR (Keep in mid that this is a folder, and not a JAR filename). e.g: `C:\Users\H4X0R\Code\Thatway\builds` or `/home/foo/minecraft_server/plugins`, etc.
+Now, right-click your project; click _Properties_; then choose _Builders_ in the left pane. Press _New_ (on the right); select _Ant Builder_; then press _OK_: (Make sure Ant is checked)<br>
+![https://imgur.com/T8HcdXT.png](https://imgur.com/T8HcdXT.png)<br>
 Select Ant, click _Edit_ on the right, then go to the _Refresh_ tab.
-Check _Refresh resources upon completion._ and select the _The project containing the selected resource_ radio button:
-![https://imgur.com/Yuvu2eQ.png](https://imgur.com/Yuvu2eQ.png)
+Check _Refresh resources upon completion._ and select the _The project containing the selected resource_ radio button:<br>
+![https://imgur.com/Yuvu2eQ.png](https://imgur.com/Yuvu2eQ.png)<br>
 Go to the _Targets_ tab; select _Set Targets..._ next to _After a "Clean":_, and make sure the option that starts with `CreateJar` is checked. Press _OK_ to close that window.
 #### (Optional) Auto-building
 Select the _Set Targets..._ button next to _Auto Build:_, and check the box next to the `CreateJar`-related entry.
