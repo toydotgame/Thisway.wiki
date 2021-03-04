@@ -16,7 +16,7 @@ git clone git@github.com:toydotgame/Thisway.git
 * Right-click in the navigation pane and select _Import_, you'll get this screen:
 * Select _Projects from Folder or Archive_.
 * Press _Next_.
-* Select the folder you just cloned:
+* Select the folder you just cloned.
 * Press _Open_.
 * Press _Finish_.
 
@@ -24,13 +24,13 @@ git clone git@github.com:toydotgame/Thisway.git
 `spigot.jar` is in the `libs/` directory of this repo.
 ### Setting up the library in Eclipse:
 * Right-click on your project and select _Properties_ (At the bottom!).
-* In the left pane, select _Java Build Path_:
+* In the left pane, select _Java Build Path_.
 * Go over to the _Libraries_ tab.
 * Select _Modulepath_:<br>
 ![https://imgur.com/yxhY1N6.png](https://imgur.com/yxhY1N6.png)
 * Press _Add JARS_ (on the right).
 * Go to the `lib/` folder in the repo. and select `spigot.jar` from that list.
-* Select _Apply and Close_:
+* Select _Apply and Close_.
 
 ### Open `src/io.github.Toydotgame` in the navigation pane.
 ### Open `Thisway.java`. That's your source code, ready for you to edit!
@@ -63,16 +63,18 @@ In `build.ant`, paste the following XML:
 </project>
 ```
 All you'll need to change here is the `location` attribute of the `<property>` tag on line 4. Change `/path/to/your/export/location/` to wherever you want to export the JAR (Keep in mid that this is a folder, and not a JAR filename). e.g: `C:\Users\H4X0R\Code\Thatway\builds` or `/home/foo/minecraft_server/plugins`, etc.
-Now, right-click your project; click _Properties_; then choose _Builders_ in the left pane. Press _New_ (on the right); select _Ant Builder_; then press _OK_: (Make sure Ant is checked)<br>
+* Now, right-click your project; click _Properties_; then choose _Builders_ in the left pane. Press _New_ (on the right); select _Ant Builder_; then press _OK_: (Make sure Ant is checked)<br>
 ![https://imgur.com/T8HcdXT.png](https://imgur.com/T8HcdXT.png)<br>
-Select Ant, click _Edit_ on the right, then go to the _Refresh_ tab.
-Check _Refresh resources upon completion._ and select the _The project containing the selected resource_ radio button:<br>
+* Select Ant, click _Edit_ on the right, then go to the _Refresh_ tab.
+* Check _Refresh resources upon completion._ and select the _The project containing the selected resource_ radio button:<br>
 ![https://imgur.com/Yuvu2eQ.png](https://imgur.com/Yuvu2eQ.png)<br>
-Go to the _Targets_ tab; select _Set Targets..._ next to _After a "Clean":_, and make sure the option that starts with `CreateJar` is checked. Press _OK_ to close that window.
+* Go to the _Targets_ tab; select _Set Targets..._ next to _After a "Clean":_, and make sure the option that starts with `CreateJar` is checked. Press _OK_ to close that window.
+
 #### (Optional) Auto-building
-Select the _Set Targets..._ button next to _Auto Build:_, and check the box next to the `CreateJar`-related entry.
-That's just about it! Press _OK_ to close the Ant properties window; then press _Apply and Close_ to close the properties window for your project. Whenever you save a file, Ant will build it.
+*Select the _Set Targets..._ button next to _Auto Build:_, and check the box next to the `CreateJar`-related entry.
+*That's just about it! Press _OK_ to close the Ant properties window; then press _Apply and Close_ to close the properties window for your project. Whenever you save a file, Ant will build it.
 <br>
+
 If you have auto-building on, you're done!
 If not, right click `build.ant` in the Package Explorer pane, right-click it, and select _Run As_ - then choose _1 Ant Build_.
 
