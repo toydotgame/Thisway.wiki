@@ -80,9 +80,6 @@ Cobweb | 30 | `WEB`
 Door(s) (Block state) | 64, 71 | `WOODEN_DOOR`, `IRON_DOOR`
 Dandelion | 37 | `YELLOW_FLOWER`
 Trapdoor | 96 | `TRAP_DOOR`
+Short Grass | 31 | `LONG_GRASS`
 
-_Please open a new issue if you try to teleport into one of these blocks, and it fails._ <br>
-If you'd like a new block added to this list, also, open a new issue. I will only accept blocks that match these criteria:
-* They're existent in Release 1.6.4.
-* They do no make the player suffocate when their head is inside.
-* They have no collision box. (Some exclusions may exist such as the Lilypad)
+_Please open a new issue if you try to teleport into one of these blocks, and it fails._
