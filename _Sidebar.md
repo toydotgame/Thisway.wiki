@@ -1,5 +1,5 @@
 <img width="25%" align="left" src="https://i.imgur.com/XZlnT7j.png" />
-<h3>Thisway Wiki</h3><br>
+<h2>Thisway Wiki</h2><br>
 <p>Here is where you can find out how Thisway works and how to use Thisway.</p>
 <h2>Pages:</h2>
 <ul>
