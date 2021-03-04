@@ -23,14 +23,15 @@ Does `/thisway` take too long to type? Try using `/tw` in place of `/thisway`!
 ### Debug Mode
 Debug Mode can be used as a separate option in the Thisway command syntax:
 ```
-/thisway <distance> [true/false]
+/thisway <distance> [true|false]
 ```
 You _must_ put in a number for `<distance>` for Thisway to work; but, optionally, you can use the `[true/false]`.
 Putting in `false` will just let Thisway work like normal; but when you do `true`, you get a lot of new things to look at!
 
-When Debug Mode is on (`DataStorage.debug == true`), Thisway will print positioning, player, world, and block data into your chat:
+When Debug Mode is on, Thisway will print positioning, player, world, and block data into your chat:
 ```
 === THISWAY DEBUG START ===
+Plugin Version: <version>
 Player Yaw: <yaw>
 Player Pitch: <pitch>
 Player Facing: <facing>
@@ -38,8 +39,8 @@ Player Position: <x>, <y>, <z>
 New Player Position (To TP to): <newX>, <y>, <newZ>
 Current World: <world>
 New Player Head Location Block Type: <block>
-<Error/Success>
 === THISWAY DEBUG END ===
+<Error/Success>
 ```
 
 #### Debug outputs can be found on the [Outputs](https://github.com/Toydotgame/Thisway/wiki/Outputs#debug-mode-output) page.
