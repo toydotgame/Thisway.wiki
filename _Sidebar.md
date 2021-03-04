@@ -1,6 +1,7 @@
 <img width="25%" align="left" src="https://i.imgur.com/XZlnT7j.png" />
 <h3 align="left">Thisway Wiki</h3>
-<p align="left">Here is where you can find out how Thisway works and how to use Thisway.</p>
+<p>Here is where you can find out how Thisway works and how to use Thisway.</p>
+<br>
 <h2>Pages:</h2>
 <ul>
     <b>
