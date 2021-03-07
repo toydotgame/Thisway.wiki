@@ -21,7 +21,7 @@ git clone git@github.com:toydotgame/Thisway.git
 * Press _Finish_.
 
 ## Importing the SDK (Spigot 1.6.4)
-`spigot.jar` is in the `libs/` directory of this repo.
+`spigot.jar` is in the `lib/` directory of this repo.
 ### Setting up the library in Eclipse:
 * Right-click on your project and select _Properties_ (At the bottom!).
 * In the left pane, select _Java Build Path_.
