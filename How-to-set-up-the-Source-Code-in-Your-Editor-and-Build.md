@@ -31,9 +31,8 @@ git clone git@github.com:toydotgame/Thisway.git
 * Press _Add JARS_ (on the right).
 * Go to the `lib/` folder in the repo. and select `spigot.jar` from that list.
 * Select _Apply and Close_.
-
-### Open `src/io.github.Toydotgame` in the navigation pane.
-### Open `Thisway.java`. That's your source code, ready for you to edit!
+* Open `src/io.github.Toydotgame` in the navigation pane.
+* Open `Thisway.java`. That's your source code, ready for you to edit!
 
 ## Building a Plugin JAR
 ### Setting up Ant
