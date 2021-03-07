@@ -70,13 +70,13 @@ All you'll need to change here is the `location` attribute of the `<property>` t
 * Go to the _Targets_ tab; select _Set Targets..._ next to _After a "Clean":_, and make sure the option that starts with `CreateJar` is checked. Press _OK_ to close that window.
 
 #### (Optional) Auto-building
-*Select the _Set Targets..._ button next to _Auto Build:_, and check the box next to the `CreateJar`-related entry.
-*That's just about it! Press _OK_ to close the Ant properties window; then press _Apply and Close_ to close the properties window for your project. Whenever you save a file, Ant will build it.
+* Select the _Set Targets..._ button next to _Auto Build:_, and check the box next to the `CreateJar`-related entry.
+* That's just about it! Press _OK_ to close the Ant properties window; then press _Apply and Close_ to close the properties window for your project. Whenever you save a file, Ant will build it.
 <br>
 
-If you have auto-building on, you're done!
-If not, right click `build.ant` in the Package Explorer pane, right-click it, and select _Run As_ - then choose _1 Ant Build_.
+* If you have auto-building on, you're done!
+* If not, right click `build.ant` in the Package Explorer pane, right-click it, and select _Run As_ - then choose _1 Ant Build_.
 
 ## Loading the plugin in your server:
-If your server is already running, type `reload` into the console to reload all plugins.
-If your server is not already running, launch it, and the plugin will be loaded automatically.
+* If your server is already running, type `reload` into the console to reload all plugins.
+* If your server is not already running, launch it, and the plugin will be loaded automatically.
