@@ -1,47 +1,16 @@
 ## Thisway Teleportation Code Overview
-Thisway uses little "steps" in it's code, making it easier to understand the basic operations of the code as it performs said "steps".
-### Timeline From When `/thisway` is Run
-* First, Thisway checks arguments passed to the command:
-    * If there's one argument, check that it's a number.
-        * Set `DataStorage.debug` to `false`. (Turn _Debug Mode_ off)
-        * Run the rest of the code.
-    * If there's two, check that the first is a number and that the second is "`true`" or "`false`".
-        * If argument 2 is "`false`", set `DataStorage.debug` to `false`. (Turn _Debug Mode_ off)
-        * If argument 2 is "`true`", set `DataStorage.debug` to `true`. (Turn _Debug Mode_ on)
-        * Run the rest of the code.
-    * The other code:
-        * If `DataStorage.debug` is `true`, print out the header (`=== THISWAY DEBUG START ===`) in yellow.
-        * Get the player's yaw. (What amount of degrees on a compass the player is looking) (Horizontal camera angle)
-            * If Debug Mode is on, print the yaw to chat.
-        * Turn the yaw into a cardinal direction (North, East, South, West).
-            * Store the direction as `DataStorage.facing`. (Thisway Light users have this stored under `DataStorage.f`, and instead of cardinal directions, there are number IDs from 0 to 3 - replacing the full words) The values for `DataStorage.facing` can be `"NORTH"`, `"EAST"`, `"SOUTH"`, and `"WEST"`.
-                * If Debug Mode is on, send the cardinal direction to chat.
-        * Get player current coordinates.
-            * If Debug Mode is on, send them to chat.
-        * Depending on the cardinal direction that the player's facing, make a new set of coordinates which will be the player's new coordinates.
-            * If `DataStorage.facing` is `"NORTH"`, modify the Z coordinate by the distance specified earlier _negatively_.
-            * If `DataStorage.facing` is `"SOUTH"`, modify the Z coordinate by the distance specified earlier.
-            * If `DataStorage.facing` is `"EAST"`, modify the X coordinate by the distance specified earlier.
-            * If `DataStorage.facing` is `"WEST"`, modify the X coordinate by the distance specified earlier _negatively_.
-        * Finalise the new coordinates for the player.
-            * If Debug Mode is on, print the modified coordinates.
-        * If the player's new location is over air, place a glass block to catch them.
-        * Get the world name.
-            * If there's Debug Mode, print the world name to chat.
-        * Get the player's pitch. (Vertical camera angle)
-        * Calculate the player's new head Y height at the new TP location.
-            * If there's a "safe" block there (See table below), continue.
-            * If there _isn't_, print an error to chat and abort.
-        * Finally, teleport the player. That's the simplest part:
-```java
-player.teleport(location);
-```
-        * `return true;` so that the console knows everything worked right.
+Thisway has a simple but very precise set of operations to teleport the player:
+* The player's X, Y, Z, camera yaw and pitch, along with their current world/deimension.
+    * X, Z, yaw, and pitch are all exact values (to ~10 decimal places). The Y is rounded to `~.0` so that the player is standing on the block.
+* The X and Z coordinates are modified by the player-specified amount relative to the cardinal direction they're facing.
+* The player's head location is calculated against a list of safe blocks. If it is a match, Thisway will continue; if not, everything stops and an error is sent to the sender.
+* If the block the player will be standing on is air, a glass block will be placed to catch them.
+* The player's actual new location is calculated and then they are teleported.
+
+Throughought this poroicess, data is collection on the player's location data. If Debug Mode is enabled, it's printed to chat. See more on Debug Mode's output [here](https://github.com/Toydotgame/Thisway/wiki/Outputs#debug-mode-output).
 
 ## Tracking of Player's Head Into a Block
 As of update 1.1 (Specifically, Commit [`73bed9a`](https://github.com/Toydotgame/Thisway/commit/73bed9a1ad8a538eb9ed1275b26b1c686b8077fc)), Thisway has a detector to see if the new location \[that it will teleport you to\] is safe for you to be teleported to (The block where your head will be!). Thisway has a select list of blocks which it will allow the player's head to be in.
-
-There is currently just a massive `if()` statement to test for any of these blocks. This is slow as all hell and will not go nicely to my users of Thisway Light. I need to make some kind of array in `DataStorage.java` with all of these Spigot IDs in it, and have that run when the plugin is initialised. If _you_ have a more efficient version, feel free to open a pull request!
 
 ### Table of Thisway "Safe" Blocks
 Name | ID | Spigot Namespaced ID
