@@ -7,10 +7,10 @@ Thisway has a simple but very precise set of operations to teleport the player:
 * If the block the player will be standing on is air, a glass block will be placed to catch them.
 * The player's actual new location is calculated and then they are teleported.
 
-Throughought this poroicess, data is collection on the player's location data. If Debug Mode is enabled, it's printed to chat. See more on Debug Mode's output [here](https://github.com/Toydotgame/Thisway/wiki/Outputs#debug-mode-output).
+Throughought this process, data is collection on the player's location data. If Debug Mode is enabled, it's printed to chat. See more on Debug Mode's output [here](https://github.com/Toydotgame/Thisway/wiki/Outputs#debug-mode-output).
 
 ## Tracking of Player's Head Into a Block
-As of update 1.1 (Specifically, Commit [`73bed9a`](https://github.com/Toydotgame/Thisway/commit/73bed9a1ad8a538eb9ed1275b26b1c686b8077fc)), Thisway has a detector to see if the new location \[that it will teleport you to\] is safe for you to be teleported to (The block where your head will be!). Thisway has a select list of blocks which it will allow the player's head to be in.
+As of update 1.1 ([`73bed9a`](https://github.com/Toydotgame/Thisway/commit/73bed9a1ad8a538eb9ed1275b26b1c686b8077fc)), Thisway has a detector to see if the new location \[that it will teleport you to\] is safe for you to be teleported to (The block where your head will be!). Thisway has a select list of blocks which it will allow the player's head to be in.
 
 ### Table of Thisway "Safe" Blocks
 Name | ID | Spigot Namespaced ID
