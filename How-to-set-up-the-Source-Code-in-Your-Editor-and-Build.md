@@ -12,8 +12,8 @@ git clone git@github.com:toydotgame/Thisway.git
 ```
 
 ## Setting up the Project in Your IDE
-* Open your IDE
-* Right-click in the navigation pane and select _Import_, you'll get this screen:
+* Open your IDE. These instructions will be exactly for Eclipse; other IDEs shouldn't be _too_ different.
+* Right-click in the navigation pane and select _Import_.
 * Select _Projects from Folder or Archive_.
 * Press _Next_.
 * Select the folder you just cloned.
@@ -31,7 +31,7 @@ git clone git@github.com:toydotgame/Thisway.git
 * Press _Add JARS_ (on the right).
 * Go to the `lib/` folder in the repo. and select `spigot.jar` from that list.
 * Select _Apply and Close_.
-* Open `src/io.github.Toydotgame` in the navigation pane.
+* Open `src/io.github.toydotgame` in the navigation pane.
 * Open `Thisway.java`. That's your source code, ready for you to edit!
 
 ## Building a Plugin JAR
